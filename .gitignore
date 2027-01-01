@@ -1,0 +1,8 @@
+.DS_Store
+.env
+*.log
+logs/
+mq_baseline.json
+*.pkl
+*.pyc
+__pycache__/

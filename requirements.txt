@@ -1,0 +1,14 @@
+# pip install -r requirements.txt --break-system-packages
+#
+# Deliberately NOT using RPi.GPIO or adafruit-blinka — neither works
+# correctly on the Raspberry Pi 5. See collector/sensors.py for detail.
+
+lgpio                # kernel GPIO character device — same layer as pinctrl
+spidev               # SPI for the MCP3008
+smbus2               # direct I2C for BME280 and BH1750
+
+psycopg2-binary      # PostgreSQL driver
+python-dotenv        # .env loading
+
+scikit-learn         # Isolation Forest
+pandas
